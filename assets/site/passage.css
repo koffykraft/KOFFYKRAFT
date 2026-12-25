@@ -261,6 +261,12 @@ img {
   text-underline-offset: 8px;
 }
 
+.stock-item .estate a {
+  color: var(--ink, #171513);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
 .label {
   margin: 0 0 22px;
   color: var(--muted);
