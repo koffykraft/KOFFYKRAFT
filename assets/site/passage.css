@@ -164,6 +164,10 @@ img {
   grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
+.door-grid.six {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
 .door {
   min-height: 154px;
   align-items: end;
@@ -297,7 +301,8 @@ img {
   .entry,
   .panel,
   .door-grid,
-  .door-grid.five {
+  .door-grid.five,
+  .door-grid.six {
     grid-template-columns: 1fr;
   }
 
